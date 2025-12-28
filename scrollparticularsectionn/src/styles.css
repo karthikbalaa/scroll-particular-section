@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: black;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  z-index: 1000;
+}
+
+.navbar button {
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+  background: white;
+  border-radius: 5px;
+}
+
+.section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  color: white;
+}
+
+.home {
+  background: #ff6b6b;
+}
+.about {
+  background: #4dabf7;
+}
+.services {
+  background: #51cf66;
+}
+.contact {
+  background: #845ef7;
+}
